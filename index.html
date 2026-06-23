@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="STUDIO — An interactive manga editorial creative agency experience.">
+  <title>STUDIO — Interactive Anthology</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Paper Grain noise overlay -->
+  <div class="paper-grain"></div>
+
+
+
+  <!-- Background Interactive Canvas -->
+  <canvas class="bg-canvas" id="bg-canvas"></canvas>
+
+  <!-- Slider Wrapper -->
+  <div class="slider-wrapper" id="slider-wrapper">
+
+    <!-- PAGE 1: COVER -->
+    <div class="page-slide active" id="slide-1">
+      <div class="poster-container">
+        <header class="poster-header">
+          <h1 class="masthead">STUDIO.</h1>
+          <div class="metadata">
+            <div class="issue">VOL. 01 / ISSUE 01</div>
+            <div class="price">¥450</div>
+          </div>
+        </header>
+
+        <div class="header-divider"></div>
+
+        <main class="poster-body">
+          <!-- Left Vertical Japanese Column -->
+          <div class="vertical-japanese" id="japanese-text">
+            <span>ア</span>
+            <span>ン</span>
+            <span>テ</span>
+            <span>ィ</span>
+            <span>グ</span>
+            <span>ラ</span>
+            <span>ヴ</span>
+            <span>ィ</span>
+            <span>テ</span>
+            <span>ィ</span>
+          </div>
+
+          <!-- Center Elements -->
+          <div class="center-content">
+            <div class="stamp-box" id="stamp-box">
+              <div class="stamp-badge">CREATIVE DIR.</div>
+            </div>
+          </div>
+
+          <!-- Right Area -->
+          <div class="right-content">
+            <div class="red-indicator" id="red-indicator"></div>
+            <div class="vertical-english">
+              INTERACTIVE ANTHOLOGY
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <!-- PAGE 2: THE BIG THREE (STREETWEAR POSTER EDITORIAL) -->
+    <div class="page-slide" id="slide-2">
+      <div class="poster-container dark-theme">
+        <header class="poster-header">
+          <div class="metadata">
+            <div class="issue">THE BIG 3</div>
+            <div class="price"></div>
+          </div>
+        </header>
+
+
+
+        <!-- Streetwear fashion editorial poster layout -->
+        <main class="poster-editorial">
+          <div class="poster-grid"></div>
+
+          <!-- Background Kanji Layer (Huge Japanese Typography) -->
+          <div class="bg-kanji-layer">
+            <span class="kanji-item" id="kanji-1">三</span>
+            <span class="kanji-item" id="kanji-2">傑</span>
+          </div>
+
+          <!-- Extreme Image Crops -->
+          <!-- Naruto: Horizontal slit showing eyes only -->
+          <div class="crop-panel naruto-eyes-panel" id="naruto-eyes-panel" data-title="THE WILL OF FIRE"
+            data-subtitle="ナルトの瞳"
+            data-desc="The fierce gaze of Uzumaki Naruto, carrying the hopes of Konohagakure and the legacy of the Hokages."
+            data-ref="Uzumaki Naruto">
+            <div class="panel-inner">
+              <img src="images/goat.jpg" alt="Naruto Eyes" class="crop-img">
+            </div>
+            <div class="panel-tag">NARUTO</div>
+          </div>
+
+          <!-- Luffy: Vertical slit / Offset box showing mouth only -->
+          <div class="crop-panel luffy-mouth-panel" id="luffy-mouth-panel" data-title="THE KING'S SMILE"
+            data-subtitle="ルフィの笑顔"
+            data-desc="Monkey D. Luffy's unshakable grin, representing the absolute freedom of the pirate path and the romance of the sea."
+            data-ref="Monkey D. Luffy">
+            <div class="panel-inner">
+              <img src="images/down7.jpg" alt="Luffy Mouth" class="crop-img">
+            </div>
+            <div class="panel-tag">LUFFY</div>
+          </div>
+
+          <!-- Ichigo: Extreme silhouette and mask crop -->
+          <div class="crop-panel ichigo-mask-panel" id="ichigo-mask-panel" data-title="THE HOLLOW WITHIN"
+            data-subtitle="黒崎一護の虚"
+            data-desc="Ichigo Kurosaki's inner Hollow mask, representing the duality of his human soul and hollow powers."
+            data-ref="Kurosaki Ichigo">
+            <div class="panel-inner">
+              <img src="images/down8.jpg" alt="Ichigo Mask" class="crop-img">
+            </div>
+            <div class="panel-tag">ICHIGO</div>
+          </div>
+
+          <!-- Interactive Detail Reveal Panel -->
+          <div class="editorial-info-panel">
+            <button class="info-close-btn" aria-label="Close details">×</button>
+            <div class="info-panel-inner">
+              <div class="info-ref"></div>
+              <h2 class="info-title"></h2>
+              <div class="info-subtitle"></div>
+              <p class="info-desc"></p>
+            </div>
+          </div>
+
+          <!-- Massive Layered English Typography -->
+          <div class="massive-english-layer" id="massive-english-layer">
+            <div class="stroke-text">THE BIG</div>
+            <div class="solid-text">THREE</div>
+            <!--<div class="stroke-text sub-text"></div>-->
+          </div>
+
+          <!-- Editorial text layers, coordinates and technical labels -->
+          <div class="editorial-info-layer">
+            <div class="coordinate-tag">LOC: 35.6762° N, 139.6503° E [SHIBUYA]</div>
+            <div class="editorial-blurb">
+              An interactive streetwear poster exploring the core geometry of shonen culture. Re-contextualized under
+              experimental poster aesthetics, high contrast compositions, and brutalist layouts.
+            </div>
+          </div>
+
+          <!-- Poster stamp & technical barcode -->
+          <div class="poster-stamp-layer">
+            <div class="mini-seal">三傑</div>
+            <div class="tech-barcode">
+              <div class="barcode-stripes"></div>
+              <span>ANTIGRAVITY // 4910247631065</span>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <!-- PAGE 3: NARUTO CHAPTER COVER -->
+    <div class="page-slide" id="slide-3">
+      <div class="poster-container dark-theme">
+        <header class="poster-header">
+          <div class="metadata">
+            <div class="issue">03 / NARUTO</div>
+            <div class="price">¥450</div>
+          </div>
+        </header>
+
+
+
+        <main class="poster-editorial naruto-cover">
+          <!-- Giant typography titles (English & Japanese) -->
+          <div class="naruto-huge-title">
+            <div class="naruto-en-title">NARUTO</div>
+            <div class="naruto-jp-title">ナルト</div>
+          </div>
+
+          <!-- High-contrast 5 manga panels grid -->
+          <div class="naruto-manga-grid">
+            <!-- Naruto & Sasuke Reconciliation -->
+            <div class="grid-panel eyes-panel span-2" data-title="RECONCILIATION" data-subtitle="和解の印"
+              data-desc="The final clash at the Valley of the End concludes with Naruto and Sasuke forming the Unison Sign, ending their lifelong rivalry."
+              data-ref="Chapter 698">
+              <div class="panel-inner">
+                <img src="images/naruto-reconciliation.jpg" alt="Naruto and Sasuke Reconciliation" class="grid-img">
+              </div>
+              <div class="grid-tag">03 / CHAPTER 01</div>
+            </div>
+
+            <!-- Sasuke & Itachi Forehead Tap -->
+            <div class="grid-panel sasuke-panel" data-title="FINAL FAREWELL" data-subtitle="最後の温もり"
+              data-desc="Itachi taps Sasuke's forehead one last time before his soul departs, leaving Sasuke with the truth of the Uchiha clan."
+              data-ref="Chapter 393">
+              <div class="panel-inner">
+                <img src="images/sasuke-itachi.jpg" alt="Sasuke & Itachi" class="grid-img">
+              </div>
+              <div class="grid-tag">ITACHI & SASUKE // TOK</div>
+            </div>
+
+            <!-- Pain Chibaku Tensei -->
+            <div class="grid-panel pain-panel" data-title="PAIN'S ASSAULT" data-subtitle="ペイン襲来"
+              data-desc="Pain demonstrates the terrifying power of the Rinnegan, flattening Konohagakure with a single Chibaku Tensei."
+              data-ref="Chapter 429">
+              <div class="panel-inner">
+                <img src="images/pain.jpg" alt="Pain Chibaku Tensei" class="grid-img">
+              </div>
+              <div class="grid-tag">PAIN // CHIBAKU TENSEI</div>
+            </div>
+
+            <!-- Madara Rinnegan -->
+            <div class="grid-panel madara-panel" data-title="SHINOBI ALLIANCE CLASH" data-subtitle="うちはマダラ参戦"
+              data-desc="Legendary shinobi Madara Uchiha single-handedly decimates the Allied Shinobi Forces, displaying unmatched Taijutsu and Ninjutsu."
+              data-ref="Chapter 560">
+              <div class="panel-inner">
+                <img src="images/madara.jpg" alt="Madara Rinnegan" class="grid-img">
+              </div>
+              <div class="grid-tag">MADARA // UCHIHA</div>
+            </div>
+
+            <!-- Hokage Monument -->
+            <div class="grid-panel monument-panel" data-title="WILL OF FIRE" data-subtitle="火の意志"
+              data-desc="The stone faces of the Hokage stand watch over the Hidden Leaf, symbolizing the enduring legacy passed down through generations."
+              data-ref="Chapter 01">
+              <div class="panel-inner">
+                <img src="images/hokage.jpg" alt="Hokage Monument" class="grid-img">
+              </div>
+              <div class="grid-tag">HOKAGE_MONUMENT.04</div>
+            </div>
+          </div>
+
+          <!-- Small vertical Japanese typography -->
+          <div class="naruto-japanese-labels">
+            <div class="label-primary">うずまきナルト</div>
+            <div class="label-secondary">第一話：参上！</div>
+          </div>
+
+          <!-- Interactive Detail Reveal Panel -->
+          <div class="editorial-info-panel">
+            <button class="info-close-btn" aria-label="Close details">×</button>
+            <div class="info-panel-inner">
+              <div class="info-ref"></div>
+              <h2 class="info-title"></h2>
+              <div class="info-subtitle"></div>
+              <p class="info-desc"></p>
+            </div>
+          </div>
+
+          <!-- Editorial text and coordinates layer -->
+          <div class="naruto-editorial-footer slide-default-content">
+            <div class="tech-coords">MASASHI KISHIMOTO // SERIALIZATION: 1999 - 2014</div>
+            <div class="chapter-content">
+              <p class="chapter-lead">
+                Created by Masashi Kishimoto, Naruto became one of the defining stories of modern shonen manga and
+                anime. First serialized in 1999, the series follows Naruto Uzumaki, a young ninja who dreams of earning
+                recognition from the village that once rejected him.
+              </p>
+              <p class="chapter-body">
+                Across its fifteen-year journey, Naruto evolved from a coming-of-age adventure into a global cultural
+                phenomenon. Its influence can be seen throughout modern anime, inspiring generations of creators and
+                fans through its memorable world, emotional storytelling, and unforgettable characters.
+              </p>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <!-- PAGE 4: ONE PIECE CHAPTER COVER -->
+    <div class="page-slide" id="slide-4">
+      <div class="poster-container dark-theme">
+        <header class="poster-header">
+          <div class="metadata">
+            <div class="issue">04 / ONE PIECE</div>
+            <div class="price">¥450</div>
+          </div>
+        </header>
+
+
+
+        <main class="poster-editorial onepiece-cover">
+          <!-- Giant typography titles (English & Japanese) -->
+          <div class="onepiece-huge-title">
+            <div class="onepiece-en-title">ONE PIECE</div>
+            <div class="onepiece-jp-title">ワンピース</div>
+          </div>
+
+          <!-- High-contrast manga panels grid -->
+          <div class="onepiece-manga-grid">
+            <!-- Straw Hat Crew Wide -->
+            <div class="grid-panel crew-panel span-2" data-title="ROOF PIECE" data-subtitle="麦わらの一味集結"
+              data-desc="The Straw Hat Pirates stand united on the rooftop of Onigashima, ready to challenge Kaido and Big Mom in the final battle for Wano."
+              data-ref="Chapter 1000">
+              <div class="panel-inner">
+                <img src="images/onepiece-crew.jpg" alt="Straw Hat Crew" class="grid-img">
+              </div>
+              <div class="grid-tag">04 / CHAPTER 1000</div>
+            </div>
+
+            <!-- Sanji, Zoro, Luffy, Usopp details -->
+            <div class="grid-panel details-panel" data-title="STRAW HATS" data-subtitle="麦わらの一味"
+              data-desc="The arc that transformed One Piece from an adventure into a story about loyalty, sacrifice, and belonging."
+              data-ref="Chapter 79">
+              <div class="panel-inner">
+                <img src="images/onepiece-details.jpg" alt="Sanji & Straw Hats" class="grid-img">
+              </div>
+              <div class="grid-tag">LUFFY & CREW // D-O-N</div>
+            </div>
+
+            <!-- Going Merry Silhouettes -->
+            <div class="grid-panel merry-panel" data-title="MERRY'S EULOGY" data-subtitle="メリー号の最後"
+              data-desc="The Straw Hats bid a tearful farewell to the Going Merry as the ship receives a viking funeral in the middle of the sea."
+              data-ref="Chapter 430">
+              <div class="panel-inner">
+                <img src="images/onepiece-merry.jpg" alt="Going Merry burning" class="grid-img">
+              </div>
+              <div class="grid-tag">MERRY // SILHOUETTES</div>
+            </div>
+          </div>
+
+          <!-- Small vertical Japanese typography labels -->
+          <div class="onepiece-japanese-labels">
+            <div class="label-primary">麦わらの一味</div>
+            <div class="label-secondary">第千話：麦わらのルフィ</div>
+          </div>
+
+          <!-- Interactive Detail Reveal Panel -->
+          <div class="editorial-info-panel">
+            <button class="info-close-btn" aria-label="Close details">×</button>
+            <div class="info-panel-inner">
+              <div class="info-ref"></div>
+              <h2 class="info-title"></h2>
+              <div class="info-subtitle"></div>
+              <p class="info-desc"></p>
+            </div>
+          </div>
+
+          <!-- Editorial text and coordinates layer -->
+          <div class="onepiece-editorial-footer slide-default-content">
+            <div class="tech-coords">EIICHIRO ODA // SERIALIZATION: 1997 - PRESENT</div>
+            <div class="chapter-content">
+              <p class="chapter-lead">
+                Created by Eiichiro Oda, One Piece is a monument of modern storytelling. First serialized in 1997, the
+                story follows Monkey D. Luffy, a boy who gains the properties of rubber and sets off to find the
+                legendary treasure to become the King of the Pirates.
+              </p>
+              <p class="chapter-body">
+                Renowned for its vast world-building, rich character history, and emotional depth, the series has broken
+                records worldwide as the best-selling manga in history. Through pure high-contrast typography and
+                dramatic black-and-white paneling, we enter a saga defined by liberty, friendship, and the romance of
+                the sea.
+              </p>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <!-- PAGE 5: BLEACH CHAPTER COVER -->
+    <div class="page-slide" id="slide-5">
+      <div class="poster-container dark-theme">
+        <header class="poster-header">
+          <div class="metadata">
+            <div class="issue">05 / BLEACH</div>
+            <div class="price">¥450</div>
+          </div>
+        </header>
+
+
+
+        <main class="poster-editorial bleach-cover">
+          <!-- Giant typography titles (English & Japanese) -->
+          <div class="bleach-huge-title">
+            <div class="bleach-en-title">BLEACH</div>
+            <div class="bleach-jp-title">ブリーチ</div>
+          </div>
+
+          <!-- High-contrast manga panels grid (All 5 photos) -->
+          <div class="bleach-manga-grid">
+            <!-- Ichigo Wide Panel -->
+            <div class="grid-panel ichigo-panel span-2" data-title="SOUL REAPER REBORN" data-subtitle="死神代行篇"
+              data-desc="Ichigo Kurosaki stands with his dual Zangetsu blades, representing the fusion of his Soul Reaper, Quincy, and Hollow powers."
+              data-ref="Chapter 542">
+              <div class="panel-inner">
+                <img src="images/bleach-ichigo.jpg" alt="Ichigo Kurosaki" class="grid-img">
+              </div>
+              <div class="grid-tag">05 / SOUL REAPER</div>
+            </div>
+
+            <!-- Urahara Close up -->
+            <div class="grid-panel urahara-panel" data-title="HATS AND CLOGS" data-subtitle="喜助の計略"
+              data-desc="Former Captain of Squad 12, Kisuke Urahara hides sharp intellect and vast spiritual knowledge behind a relaxed shopkeeper persona."
+              data-ref="Chapter 065">
+              <div class="panel-inner">
+                <img src="images/bleach-urahara.jpg" alt="Kisuke Urahara" class="grid-img">
+              </div>
+              <div class="grid-tag">URAHARA // SHOPKEEPER</div>
+            </div>
+
+            <!-- Aizen Zanpakuto -->
+            <div class="grid-panel aizen-panel" data-title="GLASSES SHATTERED" data-subtitle="鏡花水月"
+              data-desc="Sousuke Aizen reveals his ultimate betrayal of the Soul Society, removing his glasses and ascending to Hueco Mundo."
+              data-ref="Chapter 178">
+              <div class="panel-inner">
+                <img src="images/bleach-aizen.jpg" alt="Sousuke Aizen" class="grid-img">
+              </div>
+              <div class="grid-tag">AIZEN // HUECO MUNDO</div>
+            </div>
+
+            <!-- Yamamoto Captain Commander -->
+            <div class="grid-panel yamamoto-panel" data-title="ZANKA NO TACHI" data-subtitle="炎熱の元柳斎"
+              data-desc="Captain-Commander Genryusai Shigekuni Yamamoto unleashes the flame of his Bankai, drying all moisture in the Soul Society."
+              data-ref="Chapter 507">
+              <div class="panel-inner">
+                <img src="images/bleach-yamamoto.jpg" alt="Genryusai Yamamoto" class="grid-img">
+              </div>
+              <div class="grid-tag">YAMAMOTO // SOUL SOCIETY</div>
+            </div>
+
+            <!-- Yhwach Emperor -->
+            <div class="grid-panel yhwach-panel" data-title="THE ALMIGHTY" data-subtitle="ユーハバッハの眼"
+              data-desc="Yhwach, father of the Quincy and Emperor of the Wandenreich, awakens 'The Almighty' power to see and alter all possible futures."
+              data-ref="Chapter 609">
+              <div class="panel-inner">
+                <img src="images/bleach-yhwach.jpg" alt="Yhwach Emperor" class="grid-img">
+              </div>
+              <div class="grid-tag">YHWACH // QUINCY KING</div>
+            </div>
+          </div>
+
+          <!-- Small vertical Japanese typography labels -->
+          <div class="bleach-japanese-labels">
+            <div class="label-primary">死神代行</div>
+            <div class="label-secondary">第五話：黒衣の死神</div>
+          </div>
+
+          <!-- Interactive Detail Reveal Panel -->
+          <div class="editorial-info-panel">
+            <button class="info-close-btn" aria-label="Close details">×</button>
+            <div class="info-panel-inner">
+              <div class="info-ref"></div>
+              <h2 class="info-title"></h2>
+              <div class="info-subtitle"></div>
+              <p class="info-desc"></p>
+            </div>
+          </div>
+
+          <!-- Editorial text and coordinates layer -->
+          <div class="bleach-editorial-footer slide-default-content">
+            <div class="tech-coords">TITE KUBO // SERIALIZATION: 2001 - 2016</div>
+            <div class="chapter-content">
+              <p class="chapter-lead">
+                Created by Tite Kubo, Bleach is celebrated for its sharp, high-fashion art direction and poetic themes.
+                First serialized in 2001, it follows Ichigo Kurosaki, a teenager who obtains the powers of a Soul Reaper
+                to protect his town.
+              </p>
+              <p class="chapter-body">
+                Renowned for its stylish character designs and striking black-and-white visual economy, Kubo's
+                masterwork leverages bold layouts and expansive negative spaces. This layout captures the quiet,
+                mysterious strength of the Soul Society, presenting its characters through a minimalist luxury fashion
+                lens.
+              </p>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <!-- PAGE 6: COLOPHON / FOOTER -->
+    <div class="page-slide" id="slide-6">
+      <div class="poster-container colophon-theme">
+        <header class="poster-header">
+          <div class="metadata">
+            <div class="issue">COLOPHON // VOL. 01</div>
+          </div>
+        </header>
+
+        <div class="header-divider"></div>
+
+        <main class="poster-body colophon-body">
+          <!-- Left Vertical Japanese Column -->
+          <div class="vertical-japanese colophon-japanese">
+            <span>奥</span>
+            <span>付</span>
+          </div>
+
+          <!-- Center Elements -->
+          <div class="colophon-center">
+            <h1 class="colophon-masthead">STUDIO.</h1>
+            <div class="colophon-stamp">
+              <span class="stamp-text">© 2026</span>
+            </div>
+            <div class="colophon-details">
+              <p class="credits-lead">Fan-made editorial project.</p>
+              <p class="credits-sub">All rights belong to their respective owners.</p>
+            </div>
+            <div class="colophon-links">
+              <a href="#" class="colophon-link" id="disclaimer-trigger">DISCLAIMER</a>
+              <span class="link-separator">/</span>
+              <a href="https://github.com/jenilbanavani" target="_blank" rel="noopener" class="colophon-link">GITHUB</a>
+            </div>
+          </div>
+
+          <!-- Right Content: Owari Stamp -->
+          <div class="colophon-right">
+            <div class="vertical-japanese end-stamp">
+              <span>終</span>
+            </div>
+          </div>
+        </main>
+
+        <!-- Interactive Disclaimer Modal (high-contrast, editorial style) -->
+        <div class="disclaimer-modal" id="disclaimer-modal">
+          <div class="disclaimer-content">
+            <button class="modal-close-btn" id="disclaimer-close" aria-label="Close disclaimer">×</button>
+            <h3 class="modal-title">DISCLAIMER</h3>
+            <p class="modal-text">
+              This is a non-commercial, fan-made interactive design exhibition.
+              All featured artworks, characters, and names (Naruto, One Piece, Bleach) are property of their respective
+              creators (Masashi Kishimoto, Eiichiro Oda, Tite Kubo) and Shueisha. No copyright infringement is intended.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Page Pagination Controls -->
+  <div class="page-pagination">
+    <button class="pag-btn active" data-target="1" aria-label="Slide 1: Cover"></button>
+    <div class="pag-line"></div>
+    <button class="pag-btn" data-target="2" aria-label="Slide 2: The Big Three"></button>
+    <div class="pag-line"></div>
+    <button class="pag-btn" data-target="3" aria-label="Slide 3: Naruto"></button>
+    <div class="pag-line"></div>
+    <button class="pag-btn" data-target="4" aria-label="Slide 4: One Piece"></button>
+    <div class="pag-line"></div>
+    <button class="pag-btn" data-target="5" aria-label="Slide 5: Bleach"></button>
+    <div class="pag-line"></div>
+    <button class="pag-btn" data-target="6" aria-label="Slide 6: Colophon"></button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
